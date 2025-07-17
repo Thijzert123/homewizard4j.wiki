@@ -1,0 +1,1 @@
+Go to [the website](https://thijzert123.github.io/homewizard4j) for documentation.
